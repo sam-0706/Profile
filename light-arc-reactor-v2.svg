@@ -1,0 +1,504 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 1180 610" preserveAspectRatio="xMidYMid meet" role="img">
+  <title>Sushruth Samson — AI Engineer and Open-Source Builder</title>
+  <desc>An animated premium developer profile banner for Sushruth Samson, featuring an arc-reactor AI core, professional background, projects, technical skills, research, and interests.</desc>
+
+  <defs>
+    <linearGradient id="canvasGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.52" stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+
+    <linearGradient id="panelGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="0.5" stop-color="#F8FAFC" stop-opacity="0.91"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.96"/>
+    </linearGradient>
+
+    <linearGradient id="terminalGradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8FAFC" stop-opacity="0.94"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.98"/>
+    </linearGradient>
+
+    <linearGradient id="headerGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F1F5F9" stop-opacity="0.72"/>
+      <stop offset="0.55" stop-color="#F8FAFC" stop-opacity="0.48"/>
+      <stop offset="1" stop-color="#F1F5F9" stop-opacity="0.72"/>
+    </linearGradient>
+
+    <linearGradient id="accentGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="0.48" stop-color="#06B6D4"/>
+      <stop offset="1" stop-color="#10B981"/>
+      <animate attributeName="x1" values="-0.4;0.35;-0.4" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0.6;1.35;0.6" dur="10s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="reactorGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06B6D4"/>
+      <stop offset="0.42" stop-color="#2563EB"/>
+      <stop offset="0.72" stop-color="#10B981"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+      <animate attributeName="x1" values="-0.5;0.5;-0.5" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="y1" values="0;0.35;0" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0.5;1.5;0.5" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <radialGradient id="reactorCore" cx="50%" cy="42%" r="58%">
+      <stop offset="0" stop-color="#0F172A" stop-opacity="0.98"/>
+      <stop offset="0.20" stop-color="#06B6D4" stop-opacity="0.94"/>
+      <stop offset="0.58" stop-color="#2563EB" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#10B981" stop-opacity="0.06"/>
+    </radialGradient>
+
+    <radialGradient id="reactorHalo">
+      <stop offset="0" stop-color="#06B6D4" stop-opacity="0.18"/>
+      <stop offset="0.48" stop-color="#2563EB" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="borderGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0F172A" stop-opacity="0.34"/>
+      <stop offset="0.2" stop-color="#2563EB" stop-opacity="0.42"/>
+      <stop offset="0.5" stop-color="#06B6D4" stop-opacity="0.64"/>
+      <stop offset="0.8" stop-color="#10B981" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#0F172A" stop-opacity="0.34"/>
+      <animate attributeName="x1" values="-1;0.6;-1" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;1.6;0" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="reflectionGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="blueGlow">
+      <stop offset="0" stop-color="#06B6D4" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violetGlow">
+      <stop offset="0" stop-color="#2563EB" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="emeraldGlow">
+      <stop offset="0" stop-color="#10B981" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="outerShadow" x="-15%" y="-20%" width="130%" height="145%">
+      <feDropShadow dx="0" dy="16" stdDeviation="22" flood-color="#64748B" flood-opacity="0.18"/>
+    </filter>
+    <filter id="panelShadow" x="-12%" y="-15%" width="124%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#64748B" flood-opacity="0.12"/>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="reactorGlow" x="-45%" y="-45%" width="190%" height="190%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="6" result="blur"/>
+      <feFlood flood-color="#06B6D4" flood-opacity="0.45" result="color"/>
+      <feComposite in="color" in2="blur" operator="in" result="glow"/>
+      <feMerge><feMergeNode in="glow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="noise" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.78" numOctaves="3" seed="17" result="grain"/>
+      <feColorMatrix in="grain" type="saturate" values="0" result="mono"/>
+      <feBlend in="SourceGraphic" in2="mono" mode="soft-light"/>
+    </filter>
+
+    <clipPath id="outerClip"><rect x="10" y="10" width="1160" height="590" rx="30"/></clipPath>
+    <clipPath id="leftClip"><rect x="34" y="34" width="422" height="542" rx="24"/></clipPath>
+    <clipPath id="terminalClip"><rect x="480" y="34" width="668" height="542" rx="24"/></clipPath>
+
+    <mask id="roleMask1"><rect x="510" y="157" width="520" height="30" fill="white"><animate attributeName="width" values="0;520;520;0;0" keyTimes="0;.035;.145;.17;1" dur="24s" repeatCount="indefinite"/></rect></mask>
+    <mask id="roleMask2"><rect x="510" y="157" width="0" height="30" fill="white"><animate attributeName="width" values="0;520;520;0;0" keyTimes="0;.035;.145;.17;1" dur="24s" begin="4s" repeatCount="indefinite"/></rect></mask>
+    <mask id="roleMask3"><rect x="510" y="157" width="0" height="30" fill="white"><animate attributeName="width" values="0;520;520;0;0" keyTimes="0;.035;.145;.17;1" dur="24s" begin="8s" repeatCount="indefinite"/></rect></mask>
+    <mask id="roleMask4"><rect x="510" y="157" width="0" height="30" fill="white"><animate attributeName="width" values="0;520;520;0;0" keyTimes="0;.035;.145;.17;1" dur="24s" begin="12s" repeatCount="indefinite"/></rect></mask>
+    <mask id="roleMask5"><rect x="510" y="157" width="0" height="30" fill="white"><animate attributeName="width" values="0;520;520;0;0" keyTimes="0;.035;.145;.17;1" dur="24s" begin="16s" repeatCount="indefinite"/></rect></mask>
+    <mask id="roleMask6"><rect x="510" y="157" width="0" height="30" fill="white"><animate attributeName="width" values="0;520;520;0;0" keyTimes="0;.035;.145;.17;1" dur="24s" begin="20s" repeatCount="indefinite"/></rect></mask>
+
+    <line id="reactorSpoke" x1="245" y1="122" x2="245" y2="151" stroke="url(#reactorGradient)" stroke-width="3" stroke-linecap="round"/>
+    <rect id="reactorBar" x="241" y="106" width="8" height="17" rx="3.5" fill="#06B6D4"/>
+    <circle id="reactorNode" cx="245" cy="111" r="3.2" fill="#10B981"/>
+  </defs>
+
+  <g filter="url(#outerShadow)">
+    <rect x="10" y="10" width="1160" height="590" rx="30" fill="url(#canvasGradient)"/>
+  </g>
+
+  <g clip-path="url(#outerClip)">
+    <ellipse cx="145" cy="55" rx="310" ry="230" fill="url(#blueGlow)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;38 22;0 0" dur="14s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="770" cy="80" rx="360" ry="250" fill="url(#violetGlow)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;-32 28;0 0" dur="17s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="1050" cy="560" rx="300" ry="210" fill="url(#emeraldGlow)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;-25 -18;0 0" dur="19s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <g fill="#06B6D4" opacity="0.24">
+      <circle cx="92" cy="80" r="1.6"><animateMotion path="M0 0 C34 18 18 52 58 72 C18 54 34 18 0 0" dur="12s" repeatCount="indefinite"/></circle>
+      <circle cx="238" cy="42" r="1.2"><animateMotion path="M0 0 C-24 38 15 66 -8 102 C14 66 -24 38 0 0" dur="15s" repeatCount="indefinite"/></circle>
+      <circle cx="432" cy="112" r="1.4"><animateMotion path="M0 0 C25 -20 42 24 68 4 C42 24 25 -20 0 0" dur="10s" repeatCount="indefinite"/></circle>
+      <circle cx="520" cy="72" r="1.3"><animateMotion path="M0 0 C18 30 -15 60 12 92 C-15 60 18 30 0 0" dur="13s" repeatCount="indefinite"/></circle>
+      <circle cx="715" cy="54" r="1.7"><animateMotion path="M0 0 C-35 24 -20 62 -56 80 C-20 62 -35 24 0 0" dur="18s" repeatCount="indefinite"/></circle>
+      <circle cx="930" cy="98" r="1.1"><animateMotion path="M0 0 C28 25 4 58 38 84 C4 58 28 25 0 0" dur="11s" repeatCount="indefinite"/></circle>
+      <circle cx="1090" cy="64" r="1.5"><animateMotion path="M0 0 C-18 36 15 58 -14 94 C15 58 -18 36 0 0" dur="16s" repeatCount="indefinite"/></circle>
+      <circle cx="170" cy="535" r="1.3"><animateMotion path="M0 0 C24 -18 45 22 70 -4 C45 22 24 -18 0 0" dur="14s" repeatCount="indefinite"/></circle>
+      <circle cx="398" cy="560" r="1.6"><animateMotion path="M0 0 C-28 -25 5 -55 -22 -80 C5 -55 -28 -25 0 0" dur="17s" repeatCount="indefinite"/></circle>
+      <circle cx="630" cy="548" r="1.2"><animateMotion path="M0 0 C36 -16 25 -52 62 -68 C25 -52 36 -16 0 0" dur="12s" repeatCount="indefinite"/></circle>
+      <circle cx="866" cy="570" r="1.4"><animateMotion path="M0 0 C-18 -30 18 -55 -6 -88 C18 -55 -18 -30 0 0" dur="15s" repeatCount="indefinite"/></circle>
+      <circle cx="1112" cy="520" r="1.7"><animateMotion path="M0 0 C-30 -20 -44 20 -72 -6 C-44 20 -30 -20 0 0" dur="19s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <rect x="-280" y="10" width="210" height="590" fill="url(#reflectionGradient)" transform="skewX(-16)">
+      <animateTransform attributeName="transform" type="translate" values="-260 0;1650 0" dur="13s" begin="2s" repeatCount="indefinite" additive="sum"/>
+    </rect>
+    <rect x="10" y="10" width="1160" height="590" fill="#0F172A" opacity="0.012" filter="url(#noise)"/>
+  </g>
+
+  <rect x="10.75" y="10.75" width="1158.5" height="588.5" rx="29.25" fill="none" stroke="url(#borderGradient)" stroke-width="1.5"/>
+
+  <g filter="url(#panelShadow)">
+    <rect x="34" y="34" width="422" height="542" rx="24" fill="url(#panelGradient)" stroke="#0F172A" stroke-opacity="0.32"/>
+    <rect x="480" y="34" width="668" height="542" rx="24" fill="url(#terminalGradient)" stroke="#0F172A" stroke-opacity="0.34"/>
+  </g>
+
+  <rect x="35" y="35" width="420" height="1.2" rx="0.6" fill="url(#accentGradient)" opacity="0.55"/>
+  <rect x="481" y="35" width="666" height="1.2" rx="0.6" fill="url(#accentGradient)" opacity="0.62"/>
+
+  <!-- Left: animated arc-reactor AI core -->
+  <g clip-path="url(#leftClip)">
+    <text x="58" y="65" fill="#64748B" font-size="10.5" letter-spacing="1.8" font-family="SFMono-Regular, Cascadia Code, Roboto Mono, Consolas, Liberation Mono, monospace">ARC / INTELLIGENCE CORE</text>
+    <circle cx="425" cy="61" r="3" fill="#10B981" filter="url(#softGlow)">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.7;3.4;2.7" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M58 118 H96 L116 138 H137" stroke="#06B6D4" stroke-opacity="0.24"/>
+      <path d="M432 118 H394 L374 138 H353" stroke="#2563EB" stroke-opacity="0.24"/>
+      <path d="M58 360 H101 L120 340 H143" stroke="#10B981" stroke-opacity="0.22"/>
+      <path d="M432 360 H389 L370 340 H347" stroke="#06B6D4" stroke-opacity="0.22"/>
+      <path d="M76 174 H112 L130 192" stroke="#0F172A" stroke-opacity="0.16"/>
+      <path d="M414 174 H378 L360 192" stroke="#0F172A" stroke-opacity="0.16"/>
+      <circle cx="96" cy="118" r="2.2" fill="#06B6D4" stroke="none"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.8s" repeatCount="indefinite"/></circle>
+      <circle cx="394" cy="118" r="2.2" fill="#2563EB" stroke="none"><animate attributeName="opacity" values="1;0.25;1" dur="3.2s" repeatCount="indefinite"/></circle>
+      <circle cx="101" cy="360" r="2.2" fill="#10B981" stroke="none"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.6s" repeatCount="indefinite"/></circle>
+      <circle cx="389" cy="360" r="2.2" fill="#06B6D4" stroke="none"><animate attributeName="opacity" values="1;0.3;1" dur="3s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <circle cx="245" cy="240" r="153" fill="url(#reactorHalo)">
+      <animate attributeName="opacity" values="0.58;0.95;0.58" dur="4.8s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="149;156;149" dur="6.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="245" cy="240" r="48" fill="none" stroke="#06B6D4" stroke-opacity="0.42" stroke-width="1.5">
+      <animate attributeName="r" values="48;132" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.48;0" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="245" cy="240" r="48" fill="none" stroke="#2563EB" stroke-opacity="0.30" stroke-width="1">
+      <animate attributeName="r" values="48;132" dur="3.8s" begin="1.9s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.36;0" dur="3.8s" begin="1.9s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle cx="245" cy="240" r="140" fill="none" stroke="#0F172A" stroke-opacity="0.20" stroke-width="1.2"/>
+    <circle cx="245" cy="240" r="134" fill="none" stroke="url(#reactorGradient)" stroke-opacity="0.38" stroke-width="1.4" stroke-dasharray="2 7">
+      <animateTransform attributeName="transform" type="rotate" from="0 245 240" to="360 245 240" dur="28s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="245" cy="240" r="124" fill="none" stroke="#06B6D4" stroke-opacity="0.58" stroke-width="4" stroke-dasharray="5 13">
+      <animateTransform attributeName="transform" type="rotate" from="360 245 240" to="0 245 240" dur="22s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.38;0.72;0.38" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="245" cy="240" r="113" fill="none" stroke="url(#reactorGradient)" stroke-opacity="0.76" stroke-width="7" stroke-dasharray="42 13 7 13">
+      <animateTransform attributeName="transform" type="rotate" from="0 245 240" to="360 245 240" dur="17s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="245" cy="240" r="101" fill="none" stroke="#0F172A" stroke-opacity="0.20" stroke-width="1.2"/>
+
+    <g opacity="0.82">
+      <use href="#reactorSpoke"/><use href="#reactorSpoke" transform="rotate(30 245 240)"/>
+      <use href="#reactorSpoke" transform="rotate(60 245 240)"/><use href="#reactorSpoke" transform="rotate(90 245 240)"/>
+      <use href="#reactorSpoke" transform="rotate(120 245 240)"/><use href="#reactorSpoke" transform="rotate(150 245 240)"/>
+      <use href="#reactorSpoke" transform="rotate(180 245 240)"/><use href="#reactorSpoke" transform="rotate(210 245 240)"/>
+      <use href="#reactorSpoke" transform="rotate(240 245 240)"/><use href="#reactorSpoke" transform="rotate(270 245 240)"/>
+      <use href="#reactorSpoke" transform="rotate(300 245 240)"/><use href="#reactorSpoke" transform="rotate(330 245 240)"/>
+      <animateTransform attributeName="transform" type="rotate" values="0 245 240;3 245 240;0 245 240" dur="7s" repeatCount="indefinite"/>
+    </g>
+
+    <g filter="url(#softGlow)">
+      <use href="#reactorBar"/><use href="#reactorBar" transform="rotate(45 245 240)"/>
+      <use href="#reactorBar" transform="rotate(90 245 240)"/><use href="#reactorBar" transform="rotate(135 245 240)"/>
+      <use href="#reactorBar" transform="rotate(180 245 240)"/><use href="#reactorBar" transform="rotate(225 245 240)"/>
+      <use href="#reactorBar" transform="rotate(270 245 240)"/><use href="#reactorBar" transform="rotate(315 245 240)"/>
+      <animate attributeName="opacity" values="0.58;1;0.58" dur="2.8s" repeatCount="indefinite"/>
+    </g>
+
+    <g>
+      <use href="#reactorNode"/>
+      <use href="#reactorNode" transform="rotate(120 245 240)"/>
+      <use href="#reactorNode" transform="rotate(240 245 240)"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 245 240" to="360 245 240" dur="9s" repeatCount="indefinite"/>
+    </g>
+    <g opacity="0.72">
+      <circle cx="245" cy="138" r="3" fill="#2563EB"/>
+      <circle cx="245" cy="342" r="3" fill="#06B6D4"/>
+      <animateTransform attributeName="transform" type="rotate" from="360 245 240" to="0 245 240" dur="13s" repeatCount="indefinite"/>
+    </g>
+
+    <circle cx="245" cy="240" r="83" fill="#FFFFFF" fill-opacity="0.72" stroke="#0F172A" stroke-opacity="0.24" stroke-width="1.2"/>
+    <circle cx="245" cy="240" r="73" fill="none" stroke="#06B6D4" stroke-opacity="0.28" stroke-width="8">
+      <animate attributeName="stroke-opacity" values="0.16;0.42;0.16" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="245" cy="240" r="61" fill="url(#reactorCore)" opacity="0.92" filter="url(#reactorGlow)">
+      <animate attributeName="opacity" values="0.82;1;0.82" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="59;62;59" dur="4.2s" repeatCount="indefinite"/>
+    </circle>
+
+    <path d="M245 184 L296 272 L194 272 Z" fill="#FFFFFF" fill-opacity="0.52" stroke="url(#reactorGradient)" stroke-width="3" stroke-linejoin="round">
+      <animate attributeName="stroke-width" values="2.5;4;2.5" dur="3.8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M245 203 L279 262 L211 262 Z" fill="none" stroke="#06B6D4" stroke-opacity="0.66" stroke-width="1.4" stroke-linejoin="round"/>
+
+    <g stroke="#0F172A" stroke-opacity="0.52" fill="#0F172A">
+      <path d="M207 239 H223 L230 232" fill="none"/>
+      <path d="M283 239 H267 L260 232" fill="none"/>
+      <path d="M219 263 L229 253" fill="none"/>
+      <path d="M271 263 L261 253" fill="none"/>
+      <circle cx="207" cy="239" r="2"/><circle cx="283" cy="239" r="2"/>
+      <circle cx="219" cy="263" r="2"/><circle cx="271" cy="263" r="2"/>
+    </g>
+    <text x="245" y="251" text-anchor="middle" fill="#0F172A" font-size="29" font-weight="800" letter-spacing="4" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">AI</text>
+    <text x="245" y="291" text-anchor="middle" fill="#64748B" font-size="8.5" letter-spacing="2.2" font-family="SFMono-Regular, Cascadia Code, Roboto Mono, Consolas, Liberation Mono, monospace">ARC / GEN-CORE</text>
+
+    <rect x="48" y="84" width="394" height="28" fill="url(#reflectionGradient)" opacity="0.22">
+      <animateTransform attributeName="transform" type="translate" values="0 -30;0 316;0 -30" dur="8.5s" repeatCount="indefinite"/>
+    </rect>
+    <line x1="50" y1="94" x2="440" y2="94" stroke="#06B6D4" stroke-opacity="0.12" stroke-width="1">
+      <animate attributeName="y1" values="94;400;94" dur="7.8s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="94;400;94" dur="7.8s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0;0.20;0" dur="7.8s" repeatCount="indefinite"/>
+    </line>
+
+    <line x1="58" y1="423" x2="432" y2="423" stroke="#0F172A" stroke-opacity="0.34"/>
+    <text x="58" y="461" fill="#0F172A" font-size="24" font-weight="720" letter-spacing="2.8" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">SUSHRUTH.SAMSON</text>
+    <rect x="58" y="476" width="82" height="2" rx="1" fill="url(#accentGradient)">
+      <animate attributeName="width" values="82;142;82" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="58" y="505" fill="#334155" font-size="11.5" letter-spacing="1.35" font-family="SFMono-Regular, Cascadia Code, Roboto Mono, Consolas, Liberation Mono, monospace">AI ENGINEER / OPEN-SOURCE BUILDER</text>
+    <g>
+      <circle cx="63" cy="536" r="3.2" fill="#10B981" filter="url(#softGlow)">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="75" y="540" fill="#64748B" font-size="10.5" letter-spacing="1.2" font-family="SFMono-Regular, Cascadia Code, Roboto Mono, Consolas, Liberation Mono, monospace">3X HACKATHON WINNER</text>
+      <text x="424" y="540" text-anchor="end" fill="#64748B" font-size="10" font-family="SFMono-Regular, Cascadia Code, Roboto Mono, Consolas, Liberation Mono, monospace">HYD / IND</text>
+    </g>
+  </g>
+
+  <!-- Right: professional terminal -->
+  <g clip-path="url(#terminalClip)">
+    <rect x="480" y="34" width="668" height="48" fill="url(#headerGradient)"/>
+    <line x1="480" y1="82" x2="1148" y2="82" stroke="#0F172A" stroke-opacity="0.34"/>
+    <circle cx="505" cy="58" r="5" fill="#2563EB" opacity="0.48"/>
+    <circle cx="524" cy="58" r="5" fill="#06B6D4" opacity="0.48"/>
+    <circle cx="543" cy="58" r="5" fill="#10B981" opacity="0.48"/>
+    <text x="569" y="62" fill="#64748B" font-size="11" letter-spacing="0.35" font-family="SFMono-Regular, Cascadia Code, Roboto Mono, Consolas, Liberation Mono, monospace">sam-0706@github: ~/ai-systems</text>
+    <g transform="translate(1100 58)">
+      <circle r="7" fill="none" stroke="#0F172A" stroke-opacity="0.42"/>
+      <path d="M0,-7 A7,7 0 0 1 7,0" fill="none" stroke="#06B6D4" stroke-width="1.5" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="2.8s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <text x="510" y="111" fill="#64748B" font-size="12" letter-spacing="0.8" font-family="SFMono-Regular, Cascadia Code, Roboto Mono, Consolas, Liberation Mono, monospace">Hi — I’m</text>
+    <text x="510" y="148" fill="#0F172A" font-size="36" font-weight="760" letter-spacing="0.5" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">SUSHRUTH SAMSON</text>
+
+    <g fill="url(#accentGradient)" font-size="18" font-weight="650" font-family="SFMono-Regular, Cascadia Code, Roboto Mono, Consolas, Liberation Mono, monospace">
+      <g mask="url(#roleMask1)"><text x="510" y="181">&gt; AI Engineer</text><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.145;.17;1" dur="24s" repeatCount="indefinite"/></g>
+      <g mask="url(#roleMask2)" opacity="0"><text x="510" y="181">&gt; Generative AI Engineer</text><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.145;.17;1" dur="24s" begin="4s" repeatCount="indefinite"/></g>
+      <g mask="url(#roleMask3)" opacity="0"><text x="510" y="181">&gt; Open-Source Builder</text><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.145;.17;1" dur="24s" begin="8s" repeatCount="indefinite"/></g>
+      <g mask="url(#roleMask4)" opacity="0"><text x="510" y="181">&gt; Python Package Author</text><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.145;.17;1" dur="24s" begin="12s" repeatCount="indefinite"/></g>
+      <g mask="url(#roleMask5)" opacity="0"><text x="510" y="181">&gt; Human-Centered AI Builder</text><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.145;.17;1" dur="24s" begin="16s" repeatCount="indefinite"/></g>
+      <g mask="url(#roleMask6)" opacity="0"><text x="510" y="181">&gt; Developer Infrastructure Builder</text><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.145;.17;1" dur="24s" begin="20s" repeatCount="indefinite"/></g>
+    </g>
+    <g fill="#06B6D4">
+      <g><rect x="650" y="164" width="7" height="20" rx="1.5"><animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/></rect><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.145;.17;1" dur="24s" repeatCount="indefinite"/></g>
+      <g opacity="0"><rect x="756" y="164" width="7" height="20" rx="1.5"><animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/></rect><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.145;.17;1" dur="24s" begin="4s" repeatCount="indefinite"/></g>
+      <g opacity="0"><rect x="731" y="164" width="7" height="20" rx="1.5"><animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/></rect><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.145;.17;1" dur="24s" begin="8s" repeatCount="indefinite"/></g>
+      <g opacity="0"><rect x="754" y="164" width="7" height="20" rx="1.5"><animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/></rect><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.145;.17;1" dur="24s" begin="12s" repeatCount="indefinite"/></g>
+      <g opacity="0"><rect x="814" y="164" width="7" height="20" rx="1.5"><animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/></rect><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.145;.17;1" dur="24s" begin="16s" repeatCount="indefinite"/></g>
+      <g opacity="0"><rect x="868" y="164" width="7" height="20" rx="1.5"><animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/></rect><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.145;.17;1" dur="24s" begin="20s" repeatCount="indefinite"/></g>
+    </g>
+
+    <g fill="#334155" font-size="11.5" font-family="SFMono-Regular, Cascadia Code, Roboto Mono, Consolas, Liberation Mono, monospace">
+      <g><text x="510" y="207">focus:// privacy-first AI • developer infrastructure • adaptive systems</text><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.30;.34;1" dur="24s" repeatCount="indefinite"/></g>
+      <g opacity="0"><text x="510" y="207">building:// tools that turn complex AI ideas into dependable products</text><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.30;.34;1" dur="24s" begin="8s" repeatCount="indefinite"/></g>
+      <g opacity="0"><text x="510" y="207">research:// human-centered AI • adaptive interfaces • behavior change</text><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.30;.34;1" dur="24s" begin="16s" repeatCount="indefinite"/></g>
+    </g>
+
+    <line x1="510" y1="222" x2="1118" y2="222" stroke="#0F172A" stroke-opacity="0.30"/>
+    <line x1="805" y1="237" x2="805" y2="322" stroke="#0F172A" stroke-opacity="0.22"/>
+
+    <g font-family="SFMono-Regular, Cascadia Code, Roboto Mono, Consolas, Liberation Mono, monospace" font-size="10.6">
+      <g opacity="1"><circle cx="513" cy="244" r="2.2" fill="#06B6D4"/><text x="522" y="248" fill="#64748B">location</text><text x="584" y="248" fill="#0F172A">Hyderabad, India</text><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.1750;0.4500;1" dur="2s" begin="0s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 4;0 4;0 0;0 0" keyTimes="0;0.1750;0.4500;1" dur="2s" begin="0s" fill="freeze"/></g>
+      <g opacity="1"><circle cx="513" cy="269" r="2.2" fill="#2563EB"/><text x="522" y="273" fill="#64748B">education</text><text x="584" y="273" fill="#0F172A">B.E. AI &amp; DS • CBIT ’24</text><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.2350;0.5100;1" dur="2s" begin="0s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 4;0 4;0 0;0 0" keyTimes="0;0.2350;0.5100;1" dur="2s" begin="0s" fill="freeze"/></g>
+      <g opacity="1"><circle cx="513" cy="294" r="2.2" fill="#10B981"/><text x="522" y="298" fill="#64748B">journey</text><text x="584" y="298" fill="#0F172A">AI-SDE Intern → GenAI → CAIO</text><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.2950;0.5700;1" dur="2s" begin="0s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 4;0 4;0 0;0 0" keyTimes="0;0.2950;0.5700;1" dur="2s" begin="0s" fill="freeze"/></g>
+      <g opacity="1"><circle cx="513" cy="319" r="2.2" fill="#06B6D4"/><text x="522" y="323" fill="#64748B">open_source</text><text x="606" y="323" fill="#0F172A">4 PyPI packages shipped</text><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.3550;0.6300;1" dur="2s" begin="0s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 4;0 4;0 0;0 0" keyTimes="0;0.3550;0.6300;1" dur="2s" begin="0s" fill="freeze"/></g>
+
+      <g opacity="1"><circle cx="825" cy="244" r="2.2" fill="#2563EB"/><text x="834" y="248" fill="#64748B">research</text><text x="898" y="248" fill="#0F172A">2 publications</text><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.4150;0.6900;1" dur="2s" begin="0s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 4;0 4;0 0;0 0" keyTimes="0;0.4150;0.6900;1" dur="2s" begin="0s" fill="freeze"/></g>
+      <g opacity="1"><circle cx="825" cy="269" r="2.2" fill="#10B981"/><text x="834" y="273" fill="#64748B">focus</text><text x="898" y="273" fill="#0F172A">LLM/RAG • GPU infra • AI systems</text><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.4750;0.7500;1" dur="2s" begin="0s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 4;0 4;0 0;0 0" keyTimes="0;0.4750;0.7500;1" dur="2s" begin="0s" fill="freeze"/></g>
+      <g opacity="1"><circle cx="825" cy="294" r="2.2" fill="#06B6D4"/><text x="834" y="298" fill="#64748B">portfolio</text><text x="898" y="298" fill="#0F172A">sushruth-samson.vercel.com</text><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.5350;0.8100;1" dur="2s" begin="0s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 4;0 4;0 0;0 0" keyTimes="0;0.5350;0.8100;1" dur="2s" begin="0s" fill="freeze"/></g>
+      <g opacity="1"><circle cx="825" cy="319" r="2.2" fill="#2563EB"/><text x="834" y="323" fill="#64748B">email</text><text x="898" y="323" fill="#0F172A">samsushruth@gmail.com</text><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.5950;0.8700;1" dur="2s" begin="0s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 4;0 4;0 0;0 0" keyTimes="0;0.5950;0.8700;1" dur="2s" begin="0s" fill="freeze"/></g>
+    </g>
+
+    <!-- Rotating project card -->
+    <rect x="510" y="340" width="608" height="65" rx="12" fill="#F1F5F9" fill-opacity="0.42" stroke="#0F172A" stroke-opacity="0.28"/>
+    <text x="526" y="359" fill="#64748B" font-size="9.8" letter-spacing="1.25" font-family="SFMono-Regular, Cascadia Code, Roboto Mono, Consolas, Liberation Mono, monospace">FEATURED SYSTEM / LIVE INDEX</text>
+    <g font-family="SFMono-Regular, Cascadia Code, Roboto Mono, Consolas, Liberation Mono, monospace" font-size="11.6">
+      <g opacity="1"><text x="526" y="385" fill="#06B6D4">01 /</text><text x="563" y="385" fill="#0F172A">Detoxia — privacy-first adaptive behavior systems</text><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.18;.21;1" dur="20s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="8 0;0 0;0 0" keyTimes="0;.04;1" dur="20s" repeatCount="indefinite"/></g>
+      <g opacity="0"><text x="526" y="385" fill="#2563EB">02 /</text><text x="563" y="385" fill="#0F172A">AEGIS — secure, offline-ready assessment infrastructure</text><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.18;.21;1" dur="20s" begin="4s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="8 0;0 0;0 0" keyTimes="0;.04;1" dur="20s" begin="4s" repeatCount="indefinite"/></g>
+      <g opacity="0"><text x="526" y="385" fill="#10B981">03 /</text><text x="563" y="385" fill="#0F172A">What First? — pairwise ranking for decisive action</text><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.18;.21;1" dur="20s" begin="8s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="8 0;0 0;0 0" keyTimes="0;.04;1" dur="20s" begin="8s" repeatCount="indefinite"/></g>
+      <g opacity="0"><text x="526" y="385" fill="#06B6D4">04 /</text><text x="563" y="385" fill="#0F172A">function-api-builder — typed functions to production APIs</text><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.18;.21;1" dur="20s" begin="12s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="8 0;0 0;0 0" keyTimes="0;.04;1" dur="20s" begin="12s" repeatCount="indefinite"/></g>
+      <g opacity="0"><text x="526" y="385" fill="#2563EB">05 /</text><text x="563" y="385" fill="#0F172A">Next — context-efficient agentic backend generation</text><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.18;.21;1" dur="20s" begin="16s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="8 0;0 0;0 0" keyTimes="0;.04;1" dur="20s" begin="16s" repeatCount="indefinite"/></g>
+    </g>
+    <rect x="526" y="397" width="576" height="1.5" rx="0.75" fill="#0F172A" fill-opacity="0.24"/>
+    <rect x="526" y="397" width="0" height="1.5" rx="0.75" fill="url(#accentGradient)">
+      <animate attributeName="width" values="0;576;0" keyTimes="0;.96;1" dur="4s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Four rotating, resume-backed skill groups -->
+    <text x="510" y="429" fill="#64748B" font-size="10.5" letter-spacing="1.25" font-family="SFMono-Regular, Cascadia Code, Roboto Mono, Consolas, Liberation Mono, monospace">STACK://</text>
+    <g font-family="SFMono-Regular, Cascadia Code, Roboto Mono, Consolas, Liberation Mono, monospace" font-size="9.6" text-anchor="middle">
+      <g>
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.235;.25;1" dur="32s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -1;0 0" dur="6s" repeatCount="indefinite"/>
+        <text x="575" y="429" text-anchor="start" fill="#06B6D4" font-size="9.4" letter-spacing="0.9">CORE ENGINEERING • 18</text>
+        <g><rect x="510" y="441" width="58" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="539" y="457" fill="#334155">Python</text></g>
+        <g><rect x="576" y="441" width="46" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="599" y="457" fill="#334155">SQL</text></g>
+        <g><rect x="630" y="441" width="78" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="669" y="457" fill="#334155">JavaScript</text></g>
+        <g><rect x="716" y="441" width="40" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="736" y="457" fill="#334155">C</text></g>
+        <g><rect x="764" y="441" width="64" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="796" y="457" fill="#334155">FastAPI</text></g>
+        <g><rect x="836" y="441" width="54" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="863" y="457" fill="#334155">Flask</text></g>
+        <g><rect x="898" y="441" width="54" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="925" y="457" fill="#334155">React</text></g>
+        <g><rect x="960" y="441" width="60" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="990" y="457" fill="#334155">Flutter</text></g>
+        <g><rect x="1028" y="441" width="48" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="1052" y="457" fill="#334155">Dart</text></g>
+        <g><rect x="1084" y="441" width="34" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="1101" y="457" fill="#334155">Git</text></g>
+        <g><rect x="510" y="473" width="78" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="549" y="489" fill="#334155">TypeScript</text></g>
+        <g><rect x="596" y="473" width="64" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="628" y="489" fill="#334155">Next.js</text></g>
+        <g><rect x="668" y="473" width="64" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="700" y="489" fill="#334155">Node.js</text></g>
+        <g><rect x="740" y="473" width="60" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="770" y="489" fill="#334155">Docker</text></g>
+        <g><rect x="808" y="473" width="82" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="849" y="489" fill="#334155">WebSockets</text></g>
+        <g><rect x="898" y="473" width="72" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="934" y="489" fill="#334155">Streamlit</text></g>
+        <g><rect x="978" y="473" width="58" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="1007" y="489" fill="#334155">Gradio</text></g>
+        <g><rect x="1044" y="473" width="52" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="1070" y="489" fill="#334155">MERN</text></g>
+      </g>
+
+      <g opacity="0">
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.235;.25;1" dur="32s" begin="8s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -1;0 0" dur="6.4s" repeatCount="indefinite"/>
+        <text x="575" y="429" text-anchor="start" fill="#2563EB" font-size="9.4" letter-spacing="0.9">GENERATIVE AI • 15</text>
+        <g><rect x="510" y="441" width="76" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="548" y="457" fill="#334155">LangChain</text></g>
+        <g><rect x="594" y="441" width="82" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="635" y="457" fill="#334155">LlamaIndex</text></g>
+        <g><rect x="684" y="441" width="60" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="714" y="457" fill="#334155">CrewAI</text></g>
+        <g><rect x="752" y="441" width="60" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="782" y="457" fill="#334155">OpenAI</text></g>
+        <g><rect x="820" y="441" width="80" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="860" y="457" fill="#334155">Azure OpenAI</text></g>
+        <g><rect x="908" y="441" width="60" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="938" y="457" fill="#334155">Gemini</text></g>
+        <g><rect x="976" y="441" width="60" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="1006" y="457" fill="#334155">Ollama</text></g>
+        <g><rect x="1044" y="441" width="50" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="1069" y="457" fill="#334155">vLLM</text></g>
+        <g><rect x="510" y="473" width="44" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="532" y="489" fill="#334155">RAG</text></g>
+        <g><rect x="562" y="473" width="86" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="605" y="489" fill="#334155">LLM Systems</text></g>
+        <g><rect x="656" y="473" width="72" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="692" y="489" fill="#334155">AI Agents</text></g>
+        <g><rect x="736" y="473" width="88" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="780" y="489" fill="#334155">Hugging Face</text></g>
+        <g><rect x="832" y="473" width="88" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="876" y="489" fill="#334155">Transformers</text></g>
+        <g><rect x="928" y="473" width="44" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="950" y="489" fill="#334155">NLP</text></g>
+        <g><rect x="980" y="473" width="74" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="1017" y="489" fill="#334155">Guardrails</text></g>
+      </g>
+
+      <g opacity="0">
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.235;.25;1" dur="32s" begin="16s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -1;0 0" dur="6.8s" repeatCount="indefinite"/>
+        <text x="575" y="429" text-anchor="start" fill="#10B981" font-size="9.4" letter-spacing="0.9">ML / CLOUD / INFRA • 15</text>
+        <g><rect x="510" y="441" width="62" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="541" y="457" fill="#334155">PyTorch</text></g>
+        <g><rect x="580" y="441" width="78" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="619" y="457" fill="#334155">TensorFlow</text></g>
+        <g><rect x="666" y="441" width="58" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="695" y="457" fill="#334155">Azure</text></g>
+        <g><rect x="732" y="441" width="46" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="755" y="457" fill="#334155">GCP</text></g>
+        <g><rect x="786" y="441" width="46" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="809" y="457" fill="#334155">AWS</text></g>
+        <g><rect x="840" y="441" width="68" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="874" y="457" fill="#334155">Vertex AI</text></g>
+        <g><rect x="916" y="441" width="84" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="958" y="457" fill="#334155">AI Foundry</text></g>
+        <g><rect x="1008" y="441" width="86" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="1051" y="457" fill="#334155">Quantization</text></g>
+        <g><rect x="510" y="473" width="72" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="546" y="489" fill="#334155">GPU Infra</text></g>
+        <g><rect x="590" y="473" width="58" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="619" y="489" fill="#334155">MLOps</text></g>
+        <g><rect x="656" y="473" width="76" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="694" y="489" fill="#334155">Model Eval</text></g>
+        <g><rect x="740" y="473" width="82" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="781" y="489" fill="#334155">Translation</text></g>
+        <g><rect x="830" y="473" width="58" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="859" y="489" fill="#334155">Ludwig</text></g>
+        <g><rect x="896" y="473" width="94" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="943" y="489" fill="#334155">C-Transformers</text></g>
+        <g><rect x="998" y="473" width="92" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="1044" y="489" fill="#334155">Prompt Eng.</text></g>
+      </g>
+
+      <g opacity="0">
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.235;.25;1" dur="32s" begin="24s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -1;0 0" dur="7.2s" repeatCount="indefinite"/>
+        <text x="575" y="429" text-anchor="start" fill="#06B6D4" font-size="9.4" letter-spacing="0.9">DATA / PLATFORMS • 17</text>
+        <g><rect x="510" y="441" width="80" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="550" y="457" fill="#334155">PostgreSQL</text></g>
+        <g><rect x="598" y="441" width="56" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="626" y="457" fill="#334155">MySQL</text></g>
+        <g><rect x="662" y="441" width="72" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="698" y="457" fill="#334155">MongoDB</text></g>
+        <g><rect x="742" y="441" width="72" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="778" y="457" fill="#334155">BigQuery</text></g>
+        <g><rect x="822" y="441" width="72" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="858" y="457" fill="#334155">Snowflake</text></g>
+        <g><rect x="902" y="441" width="48" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="926" y="457" fill="#334155">FAISS</text></g>
+        <g><rect x="958" y="441" width="54" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="985" y="457" fill="#334155">Milvus</text></g>
+        <g><rect x="1020" y="441" width="58" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="1049" y="457" fill="#334155">Chroma</text></g>
+        <g><rect x="510" y="473" width="66" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="543" y="489" fill="#334155">Firebase</text></g>
+        <g><rect x="584" y="473" width="58" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="613" y="489" fill="#334155">Vercel</text></g>
+        <g><rect x="650" y="473" width="58" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="679" y="489" fill="#334155">Render</text></g>
+        <g><rect x="716" y="473" width="72" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="752" y="489" fill="#334155">Streamlit</text></g>
+        <g><rect x="796" y="473" width="58" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="825" y="489" fill="#334155">Gradio</text></g>
+        <g><rect x="862" y="473" width="70" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="897" y="489" fill="#334155">Bitbucket</text></g>
+        <g><rect x="940" y="473" width="58" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="969" y="489" fill="#334155">GitHub</text></g>
+        <g><rect x="1006" y="473" width="56" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.65" stroke="#2563EB" stroke-opacity="0.44"/><text x="1034" y="489" fill="#334155">GitLab</text></g>
+      </g>
+    </g>
+
+    <line x1="510" y1="514" x2="1118" y2="514" stroke="url(#accentGradient)" stroke-opacity="0.42">
+      <animate attributeName="stroke-opacity" values="0.22;0.58;0.22" dur="5s" repeatCount="indefinite"/>
+    </line>
+
+    <!-- Social destinations -->
+    <g opacity="1" transform="translate(0 0)">
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.60;0.93;1" dur="2.4s" begin="0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0 5;0 5;0 0;0 0" keyTimes="0;0.60;0.93;1" dur="2.4s" begin="0s" fill="freeze"/>
+      <g transform="translate(510 529)">
+        <path d="M8 0.8A7.2 7.2 0 0 0 5.7 14.9c.36.07.49-.16.49-.35v-1.38c-2.01.44-2.43-.85-2.43-.85-.33-.84-.8-1.06-.8-1.06-.66-.45.05-.44.05-.44.73.05 1.11.75 1.11.75.65 1.11 1.7.79 2.12.6.07-.47.25-.79.46-.97-1.6-.18-3.29-.8-3.29-3.57 0-.79.28-1.43.75-1.94-.08-.18-.33-.92.07-1.91 0 0 .61-.2 1.98.74A6.9 6.9 0 0 1 8 4.28a6.9 6.9 0 0 1 1.8.24c1.37-.94 1.98-.74 1.98-.74.4.99.15 1.73.07 1.91.47.51.75 1.15.75 1.94 0 2.78-1.69 3.38-3.3 3.56.26.23.49.67.49 1.35v2.01c0 .19.13.42.5.35A7.2 7.2 0 0 0 8 .8Z" fill="#334155"/>
+        <text x="23" y="12" fill="#334155" font-size="10.7" font-family="SFMono-Regular, Cascadia Code, Roboto Mono, Consolas, Liberation Mono, monospace">sam-0706</text>
+      </g>
+      <g transform="translate(637 529)">
+        <rect x="0.7" y="0.7" width="14.6" height="14.6" rx="3" fill="none" stroke="#334155"/>
+        <circle cx="4.6" cy="5" r="1.1" fill="#334155"/>
+        <path d="M3.6 7.2h2v5.2h-2zm3.5 0h1.9v.72c.43-.59 1.07-.94 1.88-.94 1.58 0 2.12 1.03 2.12 2.65v2.77h-2V9.98c0-.73-.16-1.24-.85-1.24-.76 0-1.05.55-1.05 1.55v2.13h-2Z" fill="#334155"/>
+        <text x="23" y="12" fill="#334155" font-size="10.7" font-family="SFMono-Regular, Cascadia Code, Roboto Mono, Consolas, Liberation Mono, monospace">sushruth-sam</text>
+      </g>
+      <g transform="translate(790 529)">
+        <circle cx="8" cy="8" r="7" fill="none" stroke="#334155"/>
+        <path d="M10.5 5.5 9.1 9.1 5.5 10.5 6.9 6.9Z" fill="none" stroke="#334155" stroke-linejoin="round"/>
+        <text x="23" y="12" fill="#334155" font-size="10.7" font-family="SFMono-Regular, Cascadia Code, Roboto Mono, Consolas, Liberation Mono, monospace">Portfolio</text>
+      </g>
+      <g transform="translate(947 529)">
+        <rect x="0.8" y="2.3" width="15" height="11.5" rx="2.2" fill="none" stroke="#334155"/>
+        <path d="m2.2 4 6.1 4.6L14.4 4" fill="none" stroke="#334155" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="23" y="12" fill="#334155" font-size="10.7" font-family="SFMono-Regular, Cascadia Code, Roboto Mono, Consolas, Liberation Mono, monospace">Email</text>
+      </g>
+    </g>
+
+    <g font-family="SFMono-Regular, Cascadia Code, Roboto Mono, Consolas, Liberation Mono, monospace" font-size="9.8" fill="#64748B">
+      <g><text x="510" y="562">beyond_code:// musician • martial artist • athlete • lifelong learner</text><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.46;.5;1" dur="16s" repeatCount="indefinite"/></g>
+      <g opacity="0"><text x="510" y="562">leadership:// AI tech lead • 13-member team • 60 coordinators</text><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.46;.5;1" dur="16s" begin="8s" repeatCount="indefinite"/></g>
+      <text x="1118" y="562" text-anchor="end" fill="#10B981">AVAILABLE FOR COLLABORATION</text>
+    </g>
+
+    <rect x="472" y="83" width="190" height="18" fill="url(#reflectionGradient)" opacity="0.24" transform="rotate(-14 472 83)">
+      <animateTransform attributeName="transform" type="translate" values="-260 0;960 0" dur="12s" begin="1.5s" repeatCount="indefinite" additive="sum"/>
+    </rect>
+  </g>
+
+  <rect x="480.75" y="34.75" width="666.5" height="540.5" rx="23.25" fill="none" stroke="url(#borderGradient)" stroke-opacity="0.68"/>
+</svg>
